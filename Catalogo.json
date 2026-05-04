@@ -1,0 +1,31 @@
+[
+  {
+    "id": "Sam",
+    "marca": "Samsung",
+    "modelo": "Galaxy S26",
+    "precio": 960.00,
+    "stock": 15
+  },
+  {
+    "id": "App",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "precio": 999.99,
+    "stock": 8
+  },
+  {
+    "id": "Xia",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Note 15 Pro",
+    "precio": 749.99,
+    "stock": 25
+  },
+  
+  {
+    "id": "Sam",
+  "marca": "Samsung",
+  "modelo": "Galaxy S25",
+  "precio": 760.00,
+  "stock": 4
+}
+]

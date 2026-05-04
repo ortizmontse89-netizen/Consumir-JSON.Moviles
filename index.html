@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Móviles</title>
+     <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: 20px auto;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+  </style>
+</head>
+<body>
+    
+  <h1 style="text-align:center;">Lista de móviles</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Marca</th>
+        <th>Modelo</th>
+        <th>Precio (€)</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-body">
+
+
+  <script>
+
+    fetch('Catalogo.json')
+      .then(response => response.json())
+      .then(data => {
+        const tabla = document.getElementById('tabla-body');
+
+        data.forEach(movil => {
+          const fila = document.createElement('tr');
+
+          fila.innerHTML = `
+            <td>${movil.id}</td>
+            <td>${movil.marca}</td>
+            <td>${movil.modelo}</td>
+            <td>${movil.precio}</td>
+            <td>${movil.stock}</td>
+          `;
+
+          tabla.appendChild(fila);
+        });
+      })
+      .catch(error => {
+        document.getElementById('tabla-body').innerHTML =
+          "<tr><td colspan='5'>Error al cargar los datos</td></tr>";
+      });
+  </script>
+
+  </script>
+</body>
+</html>
